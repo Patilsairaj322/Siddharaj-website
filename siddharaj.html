@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Siddharaj Ajit Patil – The Voice of Vision</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Montserrat:wght@300;400;500;600;700&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap" rel="stylesheet"/>
+<style>
+:root{--charcoal:#1a1a1a;--charcoal2:#222;--charcoal3:#2d2d2d;--gold:#c9a84c;--gold-light:#e2c97e;--gold-dark:#9a7a2e;--pearl:#f5f0e8;--pearl2:#ede7d9;--white:#fff;--muted:#9a9080;--border:rgba(201,168,76,.25);--shadow-gold:0 0 40px rgba(201,168,76,.15)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--charcoal);color:var(--pearl);font-family:'Montserrat',sans-serif;font-weight:400;line-height:1.7;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:9999;opacity:.4}
+
+/* LANG */
+[data-lang="en"] .mr{display:none!important}
+[data-lang="mr"] .en{display:none!important}
+[data-lang="mr"]{font-family:'Tiro Devanagari Marathi','Montserrat',sans-serif}
+[data-lang="mr"] h1,[data-lang="mr"] h2,[data-lang="mr"] h3{font-family:'Tiro Devanagari Marathi','Playfair Display',serif}
+.lang-wrap{display:flex;align-items:center;gap:4px}
+.lang-btn{background:transparent;border:1px solid var(--border);color:var(--pearl2);padding:6px 13px;font-family:'Montserrat',sans-serif;font-size:.7rem;letter-spacing:2px;cursor:pointer;transition:all .3s;font-weight:600;text-transform:uppercase}
+.lang-btn.active,.lang-btn:hover{background:var(--gold);color:var(--charcoal);border-color:var(--gold)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:16px 5%;background:rgba(26,26,26,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);transition:padding .3s;gap:12px}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--gold);letter-spacing:1px;font-weight:700;flex-shrink:0}
+.nav-logo span{color:var(--pearl);font-weight:400;font-style:italic;font-size:.75rem;display:block;letter-spacing:2px}
+.nav-links{display:flex;gap:24px;list-style:none}
+.nav-links a{color:var(--pearl2);text-decoration:none;font-size:.72rem;letter-spacing:2px;text-transform:uppercase;font-weight:500;transition:color .3s}
+.nav-links a:hover{color:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.nav-cta{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:8px 18px;font-family:'Montserrat',sans-serif;font-size:.7rem;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:all .3s;font-weight:600;text-decoration:none;white-space:nowrap}
+.nav-cta:hover{background:var(--gold);color:var(--charcoal)}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;padding:120px 6% 80px}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(201,168,76,.07) 0%,transparent 70%),radial-gradient(ellipse 40% 40% at 20% 80%,rgba(201,168,76,.05) 0%,transparent 60%),linear-gradient(180deg,#111 0%,#1a1a1a 100%)}
+.hero-orn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:700px;height:700px;border:1px solid rgba(201,168,76,.06);border-radius:50%;pointer-events:none}
+.hero-orn::before{content:'';position:absolute;inset:40px;border:1px solid rgba(201,168,76,.05);border-radius:50%}
+.hero-orn::after{content:'';position:absolute;inset:80px;border:1px solid rgba(201,168,76,.04);border-radius:50%}
+.hero-content{position:relative;z-index:2;max-width:860px}
+.hero-eyebrow{font-size:.7rem;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:24px;font-weight:600;animation:fadeUp .8s ease both}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:1.1;color:var(--white);margin-bottom:12px;animation:fadeUp .9s ease .1s both}
+.hero-title em{font-style:italic;color:var(--gold);display:block}
+.hero-sub{font-size:1rem;color:var(--muted);letter-spacing:1px;margin-bottom:36px;font-weight:500;animation:fadeUp 1s ease .2s both}
+.hero-sub strong{color:var(--gold-light);font-weight:600}
+.hero-badges{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:44px;animation:fadeUp 1s ease .3s both}
+.badge{border:1px solid var(--border);background:rgba(201,168,76,.06);padding:6px 16px;font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--pearl2);font-weight:500}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;animation:fadeUp 1s ease .4s both}
+.btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--charcoal);border:none;padding:15px 36px;font-family:'Montserrat',sans-serif;font-size:.8rem;letter-spacing:3px;text-transform:uppercase;font-weight:700;cursor:pointer;transition:all .3s;text-decoration:none;display:inline-block;box-shadow:0 8px 30px rgba(201,168,76,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(201,168,76,.45)}
+.btn-outline{background:transparent;color:var(--pearl);border:1px solid rgba(245,240,232,.3);padding:15px 36px;font-family:'Montserrat',sans-serif;font-size:.8rem;letter-spacing:3px;text-transform:uppercase;font-weight:600;cursor:pointer;transition:all .3s;text-decoration:none;display:inline-block}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.hero-scroll{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted);font-size:.62rem;letter-spacing:3px;text-transform:uppercase;animation:fadeIn 2s ease 1s both}
+.scroll-line{width:1px;height:48px;background:linear-gradient(180deg,var(--gold),transparent);animation:sl 1.5s ease infinite}
+@keyframes sl{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* SECTIONS */
+section{padding:96px 6%}
+.section-label{font-size:.65rem;letter-spacing:5px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:10px;display:block}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;color:var(--white);line-height:1.2}
+.section-title em{font-style:italic;color:var(--gold)}
+.section-header{text-align:center;margin-bottom:60px}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:14px 0 18px}
+.orn::before,.orn::after{content:'';height:1px;width:56px}
+.orn::before{background:linear-gradient(90deg,transparent,var(--gold))}
+.orn::after{background:linear-gradient(90deg,var(--gold),transparent)}
+
+/* ABOUT */
+#about{background:var(--charcoal2)}
+.about-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:72px;align-items:center;max-width:1160px;margin:0 auto}
+.about-visual{position:relative}
+.about-img-frame{width:100%;aspect-ratio:3/4;background:var(--charcoal3);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.about-img-frame::before{content:'';position:absolute;inset:-1px;background:linear-gradient(135deg,var(--gold),transparent 60%);z-index:0}
+.about-img-inner{position:absolute;inset:1px;background:var(--charcoal3);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px}
+.img-ph{font-size:3rem;color:var(--gold);opacity:.35}
+.img-ph-t{font-size:.62rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+.about-corner{position:absolute;bottom:-14px;right:-14px;width:116px;height:116px;background:linear-gradient(135deg,var(--gold-dark),var(--gold));display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;z-index:2}
+.about-corner .n{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:900;color:var(--charcoal);line-height:1}
+.about-corner .l{font-size:.52rem;letter-spacing:2px;text-transform:uppercase;color:var(--charcoal);font-weight:700;text-align:center}
+.bio{font-size:1rem;line-height:1.95;color:var(--pearl2);margin-bottom:28px;border-left:2px solid var(--gold);padding-left:22px}
+.about-facts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fc{border:1px solid var(--border);padding:18px;background:rgba(201,168,76,.04)}
+.fc .fl{font-size:.62rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:5px}
+.fc .fv{font-size:.88rem;color:var(--pearl);font-weight:500}
+
+/* GALLERY */
+#gallery{background:var(--charcoal)}
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1180px;margin:0 auto}
+.gal-item{position:relative;overflow:hidden;aspect-ratio:16/9;background:var(--charcoal3);border:1px solid var(--border);cursor:pointer;transition:transform .3s}
+.gal-item:first-child{grid-column:span 2}
+.gal-item:hover{transform:scale(1.01)}
+.gal-item:hover .gal-ov{opacity:1}
+.gal-thumb{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.gal-thumb iframe{width:100%;height:100%;border:none;display:block}
+.gal-ov{position:absolute;inset:0;background:rgba(201,168,76,.1);opacity:0;transition:opacity .3s;pointer-events:none}
+.gal-lbl{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.85));padding:20px 14px 10px;font-size:.7rem;color:var(--pearl2)}
+.gal-lbl strong{color:var(--gold);display:block;font-size:.76rem}
+.yt-ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#0f0f0f;text-decoration:none;transition:background .3s}
+.yt-ph:hover{background:#1a1a1a}
+.yt-play{font-size:2.4rem;color:var(--gold)}
+.yt-t{font-size:.68rem;color:var(--muted);text-align:center;padding:0 10px}
+
+/* SERVICES */
+#services{background:var(--charcoal2)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;max-width:1180px;margin:0 auto}
+.svc-card{border:1px solid var(--border);padding:38px 30px;background:rgba(201,168,76,.02);transition:all .3s;position:relative;overflow:hidden}
+.svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-card:hover{background:rgba(201,168,76,.06);transform:translateY(-4px)}
+.svc-icon{font-size:2rem;margin-bottom:18px;display:block}
+.svc-title{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:var(--white);margin-bottom:14px}
+.svc-list{list-style:none}
+.svc-list li{font-size:.8rem;color:var(--pearl2);padding:5px 0;border-bottom:1px solid rgba(201,168,76,.08);display:flex;align-items:flex-start;gap:8px}
+.svc-list li::before{content:'♦';color:var(--gold);font-size:.48rem;margin-top:5px;flex-shrink:0}
+
+/* AWARDS */
+#awards{background:var(--charcoal)}
+.aw-wall{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:980px;margin:0 auto}
+.aw-card{border:1px solid var(--border);padding:28px;background:rgba(201,168,76,.03);display:flex;gap:20px;align-items:flex-start;transition:all .3s}
+.aw-card:hover{background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.5);box-shadow:var(--shadow-gold)}
+.aw-medal{width:52px;height:52px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+.aw-name{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--white);line-height:1.3;margin-bottom:5px}
+.aw-org{font-size:.68rem;color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-weight:600}
+
+/* TESTIMONIALS */
+#testimonials{background:var(--charcoal2)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;max-width:1180px;margin:0 auto}
+.testi-card{border:1px solid var(--border);padding:34px 26px;background:rgba(201,168,76,.03);transition:all .3s}
+.testi-card:hover{transform:translateY(-4px);box-shadow:0 20px 60px rgba(0,0,0,.3);border-color:rgba(201,168,76,.4)}
+.q-mark{font-family:'Playfair Display',serif;font-size:5.5rem;line-height:.8;color:rgba(201,168,76,.15);margin-bottom:14px;display:block}
+.testi-txt{font-size:.88rem;color:var(--pearl2);line-height:1.85;font-style:italic;margin-bottom:22px}
+.testi-auth{border-top:1px solid var(--border);padding-top:18px}
+.auth-name{font-family:'Playfair Display',serif;font-size:.96rem;font-weight:700;color:var(--gold);margin-bottom:3px}
+.auth-role{font-size:.68rem;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;font-weight:500}
+
+/* CONTACT */
+#contact{background:linear-gradient(180deg,var(--charcoal) 0%,#111 100%);position:relative;overflow:hidden}
+#contact::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:600px;height:400px;background:radial-gradient(ellipse,rgba(201,168,76,.06) 0%,transparent 70%);pointer-events:none}
+.contact-inner{max-width:1080px;margin:0 auto}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.tagline{font-family:'Playfair Display',serif;font-size:1.45rem;font-style:italic;color:var(--pearl);margin-bottom:28px;line-height:1.45}
+.c-items{display:flex;flex-direction:column;gap:14px;margin-bottom:26px}
+.c-item{display:flex;align-items:center;gap:14px;font-size:.88rem;color:var(--pearl2)}
+.c-icon{width:42px;height:42px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:.95rem;color:var(--gold);flex-shrink:0}
+
+/* SOCIAL ICONS */
+.soc-row{display:flex;gap:10px;margin-bottom:26px}
+.soc-link{width:44px;height:44px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;transition:all .3s;text-decoration:none;flex-shrink:0}
+.soc-link svg{width:19px;height:19px;fill:var(--pearl2);transition:fill .3s}
+.soc-link:hover{border-color:transparent}
+.soc-link.ig:hover{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.soc-link.ig:hover svg,.soc-link.fb:hover svg,.soc-link.yt:hover svg,.soc-link.wa:hover svg{fill:#fff}
+.soc-link.fb:hover{background:#1877F2}
+.soc-link.yt:hover{background:#FF0000}
+.soc-link.wa:hover{background:#25D366}
+.call-btns{display:flex;gap:10px;flex-wrap:wrap}
+.cbtn{display:flex;align-items:center;gap:8px;padding:12px 20px;font-family:'Montserrat',sans-serif;font-size:.76rem;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;text-decoration:none;cursor:pointer;transition:all .3s;border:none}
+.cbtn svg{width:17px;height:17px;flex-shrink:0}
+.cbtn-wa{background:#25D366;color:#fff}
+.cbtn-wa svg{fill:#fff}
+.cbtn-wa:hover{background:#1ebe5c}
+.cbtn-call{background:var(--gold);color:var(--charcoal)}
+.cbtn-call svg{fill:var(--charcoal)}
+.cbtn-call:hover{background:var(--gold-light)}
+
+/* FORM */
+.form-wrap{border:1px solid var(--border);padding:38px;background:rgba(201,168,76,.03)}
+.form-title{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:700;color:var(--white);margin-bottom:6px}
+.form-sub{font-size:.78rem;color:var(--muted);margin-bottom:24px}
+.fg{margin-bottom:16px}
+.fl{display:block;font-size:.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:7px}
+.fc2{width:100%;background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.2);color:var(--pearl);padding:11px 14px;font-family:'Montserrat',sans-serif;font-size:.85rem;outline:none;transition:border-color .3s;border-radius:0;-webkit-appearance:none}
+.fc2:focus{border-color:var(--gold)}
+.fc2::placeholder{color:var(--muted)}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+textarea.fc2{resize:vertical;min-height:88px}
+select.fc2{cursor:pointer}
+select.fc2 option{background:var(--charcoal);color:var(--pearl)}
+.btn-sub{width:100%;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--charcoal);border:none;padding:15px;font-family:'Montserrat',sans-serif;font-size:.8rem;letter-spacing:3px;text-transform:uppercase;font-weight:700;cursor:pointer;transition:all .3s;margin-top:6px;display:flex;align-items:center;justify-content:center;gap:10px}
+.btn-sub svg{width:18px;height:18px;fill:var(--charcoal)}
+.btn-sub:hover{box-shadow:0 8px 30px rgba(201,168,76,.4);transform:translateY(-1px)}
+.f-note{font-size:.68rem;color:var(--muted);text-align:center;margin-top:10px}
+.f-note span{color:var(--gold)}
+.success-msg{display:none;background:rgba(37,211,102,.1);border:1px solid rgba(37,211,102,.3);color:#25D366;padding:14px;text-align:center;font-size:.83rem;margin-top:10px;letter-spacing:.5px}
+
+/* FOOTER */
+footer{background:#0d0d0d;border-top:1px solid var(--border);padding:44px 6%;text-align:center}
+.f-logo{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);font-weight:700;margin-bottom:7px}
+.f-tag{font-size:.72rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-bottom:24px}
+.f-soc{display:flex;justify-content:center;gap:10px;margin-bottom:24px}
+.f-copy{font-size:.7rem;color:var(--muted)}
+
+/* FLOAT */
+.float-btns{position:fixed;bottom:28px;right:28px;display:flex;flex-direction:column;gap:11px;z-index:999}
+.float-btn{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 22px rgba(0,0,0,.5);transition:all .3s}
+.float-btn:hover{transform:scale(1.12)}
+.float-btn svg{width:23px;height:23px;fill:#fff}
+.fwa{background:#25D366}
+.fig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+
+/* ANIM */
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .about-grid{grid-template-columns:1fr;gap:48px}
+  .about-visual{max-width:320px;margin:0 auto}
+  .gal-grid{grid-template-columns:1fr 1fr}
+  .gal-item:first-child{grid-column:span 2}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr;gap:44px}
+}
+@media(max-width:768px){
+  nav{padding:13px 5%}
+  .nav-links{display:none}
+  .gal-grid{grid-template-columns:1fr}
+  .gal-item:first-child{grid-column:span 1}
+  .svc-grid{grid-template-columns:1fr}
+  .aw-wall{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .fr{grid-template-columns:1fr}
+  .form-wrap{padding:22px 16px}
+  section{padding:68px 5%}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG DEFS (reusable social icons) -->
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="ico-ig" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></symbol>
+  <symbol id="ico-fb" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></symbol>
+  <symbol id="ico-yt" viewBox="0 0 24 24"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></symbol>
+  <symbol id="ico-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+  <symbol id="ico-phone" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
+</svg>
+
+<!-- ═══ NAV ═══ -->
+<nav id="mainNav">
+  <div class="nav-logo">
+    Siddharaj Ajit Patil
+    <span class="en">Vocalist &amp; Musician</span>
+    <span class="mr">गायक आणि संगीतकार</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about"><span class="en">About</span><span class="mr">परिचय</span></a></li>
+    <li><a href="#gallery"><span class="en">Gallery</span><span class="mr">गॅलरी</span></a></li>
+    <li><a href="#services"><span class="en">Services</span><span class="mr">सेवा</span></a></li>
+    <li><a href="#awards"><span class="en">Awards</span><span class="mr">पुरस्कार</span></a></li>
+    <li><a href="#contact"><span class="en">Contact</span><span class="mr">संपर्क</span></a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-wrap">
+      <button class="lang-btn active" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" onclick="setLang('mr')">मराठी</button>
+    </div>
+    <a href="#contact" class="nav-cta"><span class="en">Book Now</span><span class="mr">बुकिंग करा</span></a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-orn"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">
+      <span class="en">♦ &nbsp; A Voice That Transcends Sight &nbsp; ♦</span>
+      <span class="mr">♦ &nbsp; दृष्टीच्या पलीकडे जाणारा आवाज &nbsp; ♦</span>
+    </p>
+    <h1 class="hero-title">
+      <span class="en">The Voice of Vision:<em>Siddharaj Ajit Patil</em></span>
+      <span class="mr">दृष्टीचा आवाज:<em>सिद्धराज अजित पाटील</em></span>
+    </h1>
+    <p class="hero-sub">
+      <span class="en"><strong>Zee Marathi Sa Re Ga Ma Pa Artist</strong> &nbsp;|&nbsp; <strong>4000+ Live Performances</strong></span>
+      <span class="mr"><strong>झी मराठी सा रे ग म प कलाकार</strong> &nbsp;|&nbsp; <strong>४०००+ थेट सादरीकरण</strong></span>
+    </p>
+    <div class="hero-badges">
+      <span class="badge en">Kolhapur Heritage</span>
+      <span class="badge en">Classical &amp; Light Music</span>
+      <span class="badge en">Film &amp; Devotional</span>
+      <span class="badge en">Music Academy</span>
+      <span class="badge mr">कोल्हापूर वारसा</span>
+      <span class="badge mr">शास्त्रीय व सुगम संगीत</span>
+      <span class="badge mr">चित्रपट व भक्तिगीत</span>
+      <span class="badge mr">संगीत अकादमी</span>
+    </div>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary"><span class="en">Book a Performance</span><span class="mr">कार्यक्रम बुक करा</span></a>
+      <a href="#gallery" class="btn-outline"><span class="en">Watch Performances</span><span class="mr">सादरीकरण पहा</span></a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span class="en">Scroll</span><span class="mr">खाली जा</span>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-visual reveal">
+      <div class="about-img-frame">
+        <div class="about-img-inner">
+          
+          <img 
+            src="https://i.ibb.co/TMCGHHpx/sidhu-mic.png" 
+            alt="Siddharaj Ajit Patil, Professional Vocalist" 
+            class="artist-profile-pic"
+          />
+          <span class="img-ph-t en">Artist Portrait</span>
+          <span class="img-ph-t mr">कलाकाराचे छायाचित्र</span>
+        </div>
+      </div>
+      <div class="about-corner">
+        <span class="n">4000+</span>
+        <span class="l en">Live<br/>Shows</span>
+        <span class="l mr">थेट<br/>कार्यक्रम</span>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="section-label en">The Artist</span>
+      <span class="section-label mr">कलाकार</span>
+      <h2 class="section-title" style="text-align:left;margin-bottom:22px">
+        <span class="en">Born in <em>Kolhapur,</em><br/>Raised by Music</span>
+        <span class="mr">कोल्हापुरात जन्मलेले,<br/><em>संगीताने घडवलेले</em></span>
+      </h2>
+      <p class="bio en">Siddharaj Ajit Patil is a professional vocalist whose talent has graced the prestigious stage of Sa Re Ga Ma Pa. Representing the musical heritage of Kolhapur, his craft has been honed under the tutelage of industry icons including Gauri Kulkarni and Suresh Wadkar. With a career defined by high-profile collaborations, Siddharaj has shared the stage and studio with acclaimed artists such as Rohit Raut and Bela Shende, performing works by celebrated writers like Swanand Kirkire and Yuvraj Patil. His performances are a masterclass in technical precision and deep emotional resonance.</p>
+      <p class="bio mr">सिद्धराज अजित पाटील हे एक व्यावसायिक गायक असून त्यांनी 'सा रे ग म प' या प्रतिष्ठित व्यासपीठावर आपल्या स्वरांची जादू दाखवली आहे. कोल्हापूरच्या संगीत परंपरेचे प्रतिनिधित्व करणारे सिद्धराज यांनी गौरी कुलकर्णी आणि सुरेश वाडकर यांसारख्या दिग्गजांच्या मार्गदर्शनाखाली आपली कला निपुण केली. रोहित राऊत, बेला शेंडे यांसारख्या कलाकारांसोबत व्यासपीठ सामायिक केले आणि स्वानंद किरकिरे, युवराज पाटील यांच्या रचना सादर केल्या. त्यांचे सादरीकरण म्हणजे तांत्रिक कौशल्य आणि भावनिक खोलीचा अनोखा संगम.</p>
+      <div class="about-facts">
+        <div class="fc"><p class="fl en">Trained Under</p><p class="fl mr">गुरु</p><p class="fv en">Suresh Wadkar &amp; Gauri Kulkarni</p><p class="fv mr">सुरेश वाडकर व गौरी कुलकर्णी</p></div>
+        <div class="fc"><p class="fl en">Home City</p><p class="fl mr">गृहनगर</p><p class="fv en">Kolhapur, Maharashtra</p><p class="fv mr">कोल्हापूर, महाराष्ट्र</p></div>
+        <div class="fc"><p class="fl en">TV Appearance</p><p class="fl mr">दूरदर्शन</p><p class="fv en">Zee Marathi – Sa Re Ga Ma Pa</p><p class="fv mr">झी मराठी – सा रे ग म प</p></div>
+        <div class="fc"><p class="fl en">Collaborations</p><p class="fl mr">सहयोग</p><p class="fv en">Rohit Raut, Bela Shende &amp; more</p><p class="fv mr">रोहित राऊत, बेला शेंडे व इतर</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section id="gallery">
+  <div class="section-header reveal">
+    <span class="section-label en">Artist in Action</span><span class="section-label mr">कलाकार कृतीत</span>
+    <h2 class="section-title"><span class="en">The <em>Gallery</em></span><span class="mr"><em>गॅलरी</em></span></h2>
+    <div class="orn"><span style="color:var(--gold)">♦</span></div>
+    <p style="font-size:.86rem;color:var(--muted);max-width:500px;margin:0 auto">
+      <span class="en">Live performances, studio collaborations, and unforgettable musical moments.</span>
+      <span class="mr">थेट सादरीकरण, स्टुडिओ सहयोग आणि अविस्मरणीय संगीत क्षण.</span>
+    </p>
+  </div>
+
+  <div class="gal-grid">
+    <div class="gal-item reveal">
+      <a href="https://youtu.be/jvHiRxCIMIg?si=AepiZf5yFMPgyMBR" target="_blank" class="yt-ph" 
+         style="background-image: url('https://img.youtube.com/vi/jvHiRxCIMIg/maxresdefault.jpg'); background-size: cover; background-position: center;">
+        <div class="yt-play">▶</div>
+      </a>
+      <div class="gal-ov"></div>
+    </div>
+
+    <div class="gal-item reveal">
+      <a href="https://youtu.be/u2VDNd8qcGA?si=D2r_lDkH3qrsI76r" target="_blank" class="yt-ph"
+         style="background-image: url('https://img.youtube.com/vi/u2VDNd8qcGA/maxresdefault.jpg'); background-size: cover; background-position: center;">
+        <div class="yt-play">▶</div>
+      </a>
+      <div class="gal-ov"></div>
+    </div>
+
+    <div class="gal-item reveal">
+      <a href="https://youtu.be/YJSVC7dQUrY?si=DPG6THqzAyHAqEsF" target="_blank" class="yt-ph"
+         style="background-image: url('https://img.youtube.com/vi/YJSVC7dQUrY/maxresdefault.jpg'); background-size: cover; background-position: center;">
+        <div class="yt-play">▶</div>
+      </a>
+      <div class="gal-ov"></div>
+    </div>
+
+    <div class="gal-item reveal">
+      <a href="https://www.instagram.com/siddharajpatilofficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="yt-ph">
+        <svg viewBox="0 0 24 24" style="width:44px;height:44px;fill:var(--gold)"><use href="#ico-ig"/></svg>
+        <div class="yt-t en">Follow on Instagram</div>
+        <div class="yt-t mr">इंस्टाग्रामवर फॉलो करा</div>
+      </a>
+      <div class="gal-ov"></div>
+      <div class="gal-lbl"><strong>@siddharajpatilofficial</strong></div>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:38px">
+    <a href="https://www.youtube.com/@Nadbhramha-official" target="_blank" class="btn-outline"><span class="en">View Full YouTube Channel ↗</span><span class="mr">पूर्ण YouTube चॅनेल पहा ↗</span></a>
+  </div>
+</section>
+<!-- ═══ SERVICES ═══ -->
+<section id="services">
+  <div class="section-header reveal">
+    <span class="section-label en">Professional Offerings</span><span class="section-label mr">व्यावसायिक सेवा</span>
+    <h2 class="section-title"><span class="en">Services &amp; <em>Expertise</em></span><span class="mr">सेवा आणि <em>कौशल्य</em></span></h2>
+    <div class="orn"><span style="color:var(--gold)">♦</span></div>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card reveal">
+      <span class="svc-icon">🎤</span>
+      <h3 class="svc-title en">Live Bookings</h3><h3 class="svc-title mr">थेट कार्यक्रम बुकिंग</h3>
+      <ul class="svc-list">
+        <li><span class="en">Traditional Bhajan &amp; Bhaktigeet</span><span class="mr">भजन आणि भक्तिगीत</span></li>
+        <li><span class="en">Bhavgeet Performances</span><span class="mr">भावगीत सादरीकरण</span></li>
+        <li><span class="en">Hindi &amp; Marathi Light Songs</span><span class="mr">हिंदी व मराठी सुगम गीत</span></li>
+        <li><span class="en">Karaoke Nights &amp; Events</span><span class="mr">कराओके कार्यक्रम</span></li>
+        <li><span class="en">Wedding Ceremonies &amp; Sangeet</span><span class="mr">लग्न व संगीत सोहळा</span></li>
+        <li><span class="en">Cultural Programs &amp; Festivals</span><span class="mr">सांस्कृतिक कार्यक्रम</span></li>
+      </ul>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-icon">🎼</span>
+      <h3 class="svc-title en">Music Production</h3><h3 class="svc-title mr">संगीत निर्मिती</h3>
+      <ul class="svc-list">
+        <li><span class="en">Film &amp; Album Composition</span><span class="mr">चित्रपट व अल्बम रचना</span></li>
+        <li><span class="en">Jingles &amp; Commercial Audio</span><span class="mr">जिंगल्स व व्यावसायिक ऑडिओ</span></li>
+        <li><span class="en">Devotional Songs &amp; Albums</span><span class="mr">भक्तिगीत व अल्बम</span></li>
+        <li><span class="en">Love Song Recordings</span><span class="mr">प्रेमगीत रेकॉर्डिंग</span></li>
+        <li><span class="en">Studio Sessions</span><span class="mr">स्टुडिओ सत्र</span></li>
+        <li><span class="en">Playback Vocals</span><span class="mr">पार्श्वगायन</span></li>
+      </ul>
+    </div>
+    <div class="svc-card reveal">
+      <span class="svc-icon">🎹</span>
+      <h3 class="svc-title en">Music Academy</h3><h3 class="svc-title mr">संगीत अकादमी</h3>
+      <ul class="svc-list">
+        <li><span class="en">Light Music – Online &amp; Offline</span><span class="mr">सुगम संगीत (ऑनलाइन/ऑफलाइन)</span></li>
+        <li><span class="en">Classical Vocal Training</span><span class="mr">शास्त्रीय गायन प्रशिक्षण</span></li>
+        <li><span class="en">Harmonium Classes</span><span class="mr">हार्मोनियम वर्ग</span></li>
+        <li><span class="en">Keyboard / Piano Lessons</span><span class="mr">कीबोर्ड / पियानो</span></li>
+        <li><span class="en">Performance Coaching</span><span class="mr">सादरीकरण प्रशिक्षण</span></li>
+        <li><span class="en">Beginner to Advanced</span><span class="mr">नवशिक्या ते प्रगत</span></li>
+      </ul>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:44px"><a href="#contact" class="btn-primary"><span class="en">Enquire Now</span><span class="mr">आत्ताच चौकशी करा</span></a></div>
+</section>
+
+<!-- ═══ AWARDS ═══ -->
+<section id="awards">
+  <div class="section-header reveal">
+    <span class="section-label en">Recognition &amp; Honours</span><span class="section-label mr">मान्यता आणि सन्मान</span>
+    <h2 class="section-title"><span class="en">Wall of <em>Fame</em></span><span class="mr"><em>सन्मान</em> दालन</span></h2>
+    <div class="orn"><span style="color:var(--gold)">♦</span></div>
+  </div>
+  <div class="aw-wall">
+    <div class="aw-card reveal"><div class="aw-medal">🏆</div><div><p class="aw-name en">Kolhapur Swarshri</p><p class="aw-name mr">कोल्हापूर स्वरश्री</p><p class="aw-org en">Lokmat Presents</p><p class="aw-org mr">लोकमत प्रस्तुत</p></div></div>
+    <div class="aw-card reveal"><div class="aw-medal">🥇</div><div><p class="aw-name en">Mumbai International Award — Vocalist</p><p class="aw-name mr">मुंबई आंतरराष्ट्रीय पुरस्कार — गायक</p><p class="aw-org en">Mumbai International</p><p class="aw-org mr">मुंबई इंटरनॅशनल</p></div></div>
+    <div class="aw-card reveal"><div class="aw-medal">🎖️</div><div><p class="aw-name en">Best Singer — Aajivasan</p><p class="aw-name mr">सर्वोत्कृष्ट गायक — आजीवसन</p><p class="aw-org en">Suresh Wadkar Academy</p><p class="aw-org mr">सुरेश वाडकर अकादमी</p></div></div>
+    <div class="aw-card reveal"><div class="aw-medal">🌟</div><div><p class="aw-name en">State Level 1st Rank</p><p class="aw-name mr">राज्यस्तरीय प्रथम क्रमांक</p><p class="aw-org en">100th Birth Anniversary — Sudhir Phadke</p><p class="aw-org mr">सुधीर फडके जन्मशताब्दी</p></div></div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials">
+  <div class="section-header reveal">
+    <span class="section-label en">Words from the World</span><span class="section-label mr">मान्यवरांचे मनोगत</span>
+    <h2 class="section-title"><span class="en">What They <em>Say</em></span><span class="mr">त्यांचे <em>अभिप्राय</em></span></h2>
+    <div class="orn"><span style="color:var(--gold)">♦</span></div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <span class="q-mark">"</span>
+      <p class="testi-txt en">Siddharaj possesses an extraordinary gift — the ability to render every lyric with a depth of feeling that transcends the ordinary. His renditions of my compositions have always moved me deeply. A truly rare and soulful voice of our generation.</p>
+      <p class="testi-txt mr">सिद्धराजकडे एक असाधारण देणगी आहे — प्रत्येक शब्द भावनेच्या खोलीसह गाण्याची क्षमता. माझ्या रचनांचे त्यांनी केलेले सादरीकरण मला नेहमीच भावते. आपल्या पिढीतील एक दुर्मिळ आणि भावपूर्ण आवाज.</p>
+      <div class="testi-auth"><p class="auth-name">युवराज पाटील / Yuvraj Patil</p><p class="auth-role en">Writer — Various Cinema Productions</p><p class="auth-role mr">लेखक — विविध चित्रपट निर्मिती</p></div>
+    </div>
+    <div class="testi-card reveal">
+      <span class="q-mark">"</span>
+      <p class="testi-txt en">In a world where talent is abundant, artists of Siddharaj's calibre are rare. His performance at our cultural program was unforgettable — dignified, powerful, and deeply touching. A true ambassador of Maharashtra's musical tradition.</p>
+      <p class="testi-txt mr">जिथे प्रतिभा विपुल आहे, तिथेही सिद्धराजसारखे कलाकार दुर्मिळ असतात. आमच्या कार्यक्रमातील त्यांचे सादरीकरण अविस्मरणीय होते — प्रतिष्ठित, शक्तिशाली आणि हृदयस्पर्शी.</p>
+      <div class="testi-auth"><p class="auth-name">काशीनाथ नारकर महाराज / Kashinath Narkar Maharaj</p><p class="auth-role en">Administration, Maharashtra Government</p><p class="auth-role mr">प्रशासन, महाराष्ट्र शासन</p></div>
+    </div>
+    <div class="testi-card reveal">
+      <span class="q-mark">"</span>
+      <p class="testi-txt en">We engaged Siddharaj for our official cultural event, and he delivered a performance of the highest order. His professionalism, vocal mastery, and emotional impact left every officer and guest completely spellbound.</p>
+      <p class="testi-txt mr">आम्ही सिद्धराजला अधिकृत सांस्कृतिक कार्यक्रमासाठी बोलावले. त्यांचा व्यावसायिकपणा, स्वरसामर्थ्य आणि भावनिक प्रभाव यांनी सर्व अधिकारी व पाहुणे मंत्रमुग्ध झाले.</p>
+      <div class="testi-auth"><p class="auth-name">भापकर साहेब / Bhapkar Sir</p><p class="auth-role en">Police Service, Maharashtra</p><p class="auth-role mr">पोलीस सेवा, महाराष्ट्र</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-header reveal">
+      <span class="section-label en">Get in Touch</span><span class="section-label mr">संपर्क साधा</span>
+      <h2 class="section-title"><span class="en">Book a <em>Performance</em></span><span class="mr">कार्यक्रम <em>बुक करा</em></span></h2>
+      <div class="orn"><span style="color:var(--gold)">♦</span></div>
+      <p style="font-size:.86rem;color:var(--muted);max-width:480px;margin:0 auto">
+        <span class="en">Ready to elevate your event with the finest music? Reach out today.</span>
+        <span class="mr">तुमच्या कार्यक्रमाला उत्तम संगीताची उंची द्यायची आहे? आज संपर्क करा.</span>
+      </p>
+    </div>
+    <div class="contact-grid">
+      <!-- LEFT -->
+      <div class="reveal">
+        <p class="tagline">
+          <span class="en">"Let the music speak what words cannot express."</span>
+          <span class="mr">"जे शब्द सांगू शकत नाहीत ते संगीत सांगते."</span>
+        </p>
+        <div class="c-items">
+          <div class="c-item"><span class="c-icon">📍</span><span class="en">Kolhapur, Maharashtra, India</span><span class="mr">कोल्हापूर, महाराष्ट्र, भारत</span></div>
+          <div class="c-item">
+            <span class="c-icon"><svg style="width:18px;height:18px;fill:var(--gold)"><use href="#ico-wa"/></svg></span>
+            <span>WhatsApp: <strong style="color:var(--gold)">+91 88882 05337</strong></span>
+          </div>
+          <div class="c-item">
+            <span class="c-icon"><svg style="width:18px;height:18px;fill:var(--gold)"><use href="#ico-phone"/></svg></span>
+            <span><span class="en">Call: </span><span class="mr">कॉल: </span><strong style="color:var(--gold)">+91 92840 63977</strong></span>
+          </div>
+          <div class="c-item"><span class="c-icon">🎤</span><span class="en">Live Bookings | Production | Academy</span><span class="mr">बुकिंग | निर्मिती | अकादमी</span></div>
+        </div>
+
+        <!-- SOCIAL ICONS -->
+        <div class="soc-row">
+          <a href="https://www.instagram.com/siddharajpatilofficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="soc-link ig" title="Instagram"><svg><use href="#ico-ig"/></svg></a>
+          <a href="https://www.facebook.com/shiddharaj.patil/" target="_blank" class="soc-link fb" title="Facebook"><svg><use href="#ico-fb"/></svg></a>
+          <a href="https://www.youtube.com/@Nadbhramha-official" target="_blank" class="soc-link yt" title="YouTube"><svg><use href="#ico-yt"/></svg></a>
+          <a href="https://wa.me/918888205337" target="_blank" class="soc-link wa" title="WhatsApp"><svg><use href="#ico-wa"/></svg></a>
+        </div>
+
+        <!-- CALL BUTTONS -->
+        <div class="call-btns">
+          <a href="https://wa.me/918888205337?text=Hello%20Siddharaj%2C%20I%20would%20like%20to%20book%20a%20performance." target="_blank" class="cbtn cbtn-wa">
+            <svg><use href="#ico-wa"/></svg>
+            <span class="en">WhatsApp</span><span class="mr">व्हॉट्सअ‍ॅप</span>
+          </a>
+          <a href="tel:+919284063977" class="cbtn cbtn-call">
+            <svg><use href="#ico-phone"/></svg>
+            <span class="en">Call Now</span><span class="mr">आता कॉल करा</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="form-wrap reveal">
+        <h3 class="form-title en">Book a Programme</h3>
+        <h3 class="form-title mr">कार्यक्रम बुक करा</h3>
+        <p class="form-sub en">Your booking details will be sent directly to Siddharaj via WhatsApp.</p>
+        <p class="form-sub mr">तुमचे बुकिंग तपशील थेट व्हॉट्सअ‍ॅपद्वारे पाठवले जातील.</p>
+        <div class="fr">
+          <div class="fg"><label class="fl"><span class="en">Full Name *</span><span class="mr">पूर्ण नाव *</span></label><input type="text" id="f_name" class="fc2" placeholder="Your name" required/></div>
+          <div class="fg"><label class="fl"><span class="en">Phone Number *</span><span class="mr">फोन नंबर *</span></label><input type="tel" id="f_phone" class="fc2" placeholder="+91 XXXXXXXXXX" required/></div>
+        </div>
+        <div class="fg"><label class="fl"><span class="en">Address / City *</span><span class="mr">पत्ता / शहर *</span></label><input type="text" id="f_address" class="fc2" placeholder="City or full address" required/></div>
+        <div class="fr">
+          <div class="fg">
+            <label class="fl"><span class="en">Event Type</span><span class="mr">कार्यक्रम प्रकार</span></label>
+            <select id="f_event" class="fc2">
+              <option value="">Select / निवडा</option>
+              <option>Wedding / Sangeet | लग्न / संगीत</option>
+              <option>Bhajan / Kirtan | भजन / कीर्तन</option>
+              <option>Cultural Program | सांस्कृतिक कार्यक्रम</option>
+              <option>Corporate Event | कॉर्पोरेट</option>
+              <option>Concert / Stage Show | मैफल</option>
+              <option>Film / Album | चित्रपट</option>
+              <option>Music Classes | संगीत वर्ग</option>
+              <option>Other | इतर</option>
+            </select>
+          </div>
+          <div class="fg"><label class="fl"><span class="en">Preferred Date</span><span class="mr">पसंतीची तारीख</span></label><input type="date" id="f_date" class="fc2"/></div>
+        </div>
+        <div class="fg"><label class="fl"><span class="en">Programme Details</span><span class="mr">कार्यक्रमाचा तपशील</span></label><textarea id="f_msg" class="fc2" placeholder="Venue, audience size, requirements..."></textarea></div>
+        <button onclick="sendBookingWhatsApp()" class="btn-sub">
+          <svg><use href="#ico-wa"/></svg>
+          <span class="en">Send Booking via WhatsApp</span>
+          <span class="mr">व्हॉट्सअ‍ॅपद्वारे बुकिंग पाठवा</span>
+        </button>
+        <p class="f-note"><span class="en">Sent directly to Siddharaj's WhatsApp. <span>100% Private &amp; Secure.</span></span><span class="mr">थेट सिद्धराजच्या व्हॉट्सअ‍ॅपवर. <span>१००% खाजगी व सुरक्षित.</span></span></p>
+        <div class="success-msg" id="successMsg">
+          <span class="en">✔ Booking request sent! Siddharaj will contact you shortly.</span>
+          <span class="mr">✔ बुकिंग विनंती पाठवली! सिद्धराज लवकरच संपर्क करतील.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="f-logo">Siddharaj Ajit Patil</div>
+  <p class="f-tag"><span class="en">The Voice of Vision · Kolhapur · Maharashtra</span><span class="mr">दृष्टीचा आवाज · कोल्हापूर · महाराष्ट्र</span></p>
+  <div class="f-soc">
+    <a href="https://www.instagram.com/siddharajpatilofficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="soc-link ig" title="Instagram"><svg><use href="#ico-ig"/></svg></a>
+    <a href="https://www.facebook.com/shiddharaj.patil/" target="_blank" class="soc-link fb" title="Facebook"><svg><use href="#ico-fb"/></svg></a>
+    <a href="https://www.youtube.com/@Nadbhramha-official" target="_blank" class="soc-link yt" title="YouTube"><svg><use href="#ico-yt"/></svg></a>
+    <a href="https://wa.me/918888205337" target="_blank" class="soc-link wa" title="WhatsApp"><svg><use href="#ico-wa"/></svg></a>
+  </div>
+  <p class="f-copy"><span class="en">© 2025 Siddharaj Ajit Patil. All rights reserved. &nbsp;|&nbsp; Crafted with ♦ for a Voice Beyond Vision.</span><span class="mr">© २०२५ सिद्धराज अजित पाटील. सर्व हक्क राखीव. &nbsp;|&nbsp; ♦ ने दृष्टीच्या पलीकडे जाणाऱ्या आवाजासाठी निर्मित.</span></p>
+</footer>
+
+<!-- ═══ FLOATING BUTTONS ═══ -->
+<div class="float-btns">
+  <a href="https://wa.me/918888205337?text=Hello%20Siddharaj%2C%20I%20would%20like%20to%20book%20a%20performance." target="_blank" class="float-btn fwa" title="WhatsApp"><svg><use href="#ico-wa"/></svg></a>
+  <a href="https://www.instagram.com/siddharajpatilofficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="float-btn fig" title="Instagram"><svg><use href="#ico-ig"/></svg></a>
+</div>
+
+<script>
+/* LANG */
+function setLang(lang){
+  document.documentElement.setAttribute('data-lang',lang);
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelector(`.lang-btn[onclick="setLang('${lang}')"]`).classList.add('active');
+}
+
+/* SCROLL REVEAL */
+const io=new IntersectionObserver(entries=>{
+  entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*80);io.unobserve(e.target)}});
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* NAV SHRINK */
+window.addEventListener('scroll',()=>{
+  document.querySelector('nav').style.padding=window.scrollY>60?'10px 5%':'16px 5%';
+});
+
+/* WHATSAPP BOOKING */
+function sendBookingWhatsApp(){
+  const name=document.getElementById('f_name').value.trim();
+  const phone=document.getElementById('f_phone').value.trim();
+  const address=document.getElementById('f_address').value.trim();
+  const event=document.getElementById('f_event').value;
+  const date=document.getElementById('f_date').value;
+  const msg=document.getElementById('f_msg').value.trim();
+  const lang=document.documentElement.getAttribute('data-lang');
+  if(!name||!phone||!address){
+    alert(lang==='mr'?'कृपया नाव, फोन नंबर आणि पत्ता भरा.':'Please fill in your Name, Phone Number, and Address.');
+    return;
+  }
+  const text=`🎤 *New Booking Request / नवीन बुकिंग विनंती*
+*Siddharaj Ajit Patil / सिद्धराज अजित पाटील*
+
+👤 *Name / नाव:* ${name}
+📞 *Phone / फोन:* ${phone}
+📍 *Address / पत्ता:* ${address}
+🎭 *Event / कार्यक्रम:* ${event||'Not specified'}
+📅 *Date / तारीख:* ${date||'Not specified'}
+📝 *Details / तपशील:* ${msg||'No additional details.'}
+
+_Sent via website booking form_`;
+  window.open(`https://wa.me/918888205337?text=${encodeURIComponent(text)}`,'_blank');
+  const sm=document.getElementById('successMsg');
+  sm.style.display='block';
+  setTimeout(()=>sm.style.display='none',7000);
+}
+</script>
+</body>
+</html>
